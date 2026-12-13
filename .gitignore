@@ -1,0 +1,22 @@
+# Material de la cátedra y de terceros: no es nuestro para publicar
+*.pdf
+*.doc
+*.ppt
+posibles_proyectos/
+
+# Decks anteriores (se regeneran con deck-generator; el entregado es TIF2-Pitch-Marcha-v3.pptx)
+TIF2-Pitch-Deck.pptx
+TIF2-Pitch-Marcha.pptx
+
+# Dependencias y archivos del sistema
+node_modules/
+.DS_Store
+
+# Respaldos, maquetas y capturas de trabajo del generador
+deck-generator/build/respaldo/
+deck-generator/build/arte-pitch/
+deck-generator/build/assets-paleta-anterior/
+deck-generator/build/*.antes-*
+deck-generator/build/*.png
+deck-generator/build/*.pptx
+deck-generator/build/mock-*.html

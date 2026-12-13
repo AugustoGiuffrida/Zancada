@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><title>rasterizar</title>
+<body style="background:#111;color:#ddd;font:13px system-ui;padding:20px">
+<div id="log">listo</div>
+<script>
+window.rasterizar = async function(lista){
+  const salida = {};
+  for (const [nombre, w, h, escala] of lista){
+    const img = new Image();
+    await new Promise((ok, err) => { img.onload = ok; img.onerror = err;
+      img.src = '../assets-svg/' + nombre + '.svg?v=' + Date.now(); });
+    const c = document.createElement('canvas');
+    c.width = Math.round(w * escala); c.height = Math.round(h * escala);
+    const g = c.getContext('2d');
+    g.imageSmoothingEnabled = true; g.imageSmoothingQuality = 'high';
+    g.drawImage(img, 0, 0, c.width, c.height);
+    salida[nombre] = c.toDataURL('image/png').split(',')[1];
+    document.getElementById('log').textContent = nombre + ' ' + c.width + 'x' + c.height;
+  }
+  return salida;
+};
+</script>
+<script>
+window.rasterizarYGuardar = async function(lista){
+  const png = await window.rasterizar(lista);
+  const r = await fetch('/', {method:'POST', body: JSON.stringify(png)});
+  const j = await r.json();
+  document.getElementById('log').textContent = j.guardados.join(' · ');
+  return j;
+};
+</script>

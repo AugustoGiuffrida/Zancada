@@ -1,0 +1,77 @@
+[
+ {
+  "slide": 17,
+  "textos": [
+   "PROBLEMÁTICA 04",
+   "Trayectorias en almacenes",
+   "TIF2 · Augusto José Giuffrida Rey"
+  ]
+ },
+ {
+  "slide": 18,
+  "textos": [
+   "04  ·  TRAYECTORIAS EN ALMACENES",
+   "El problema",
+   "1",
+   "La operación dentro de los almacenes implica desplazamientos constantes de personas entre diferentes zonas.",
+   "2",
+   "Actualmente, no se dispone de un registro de los recorridos realizados, la cantidad de desplazamientos entre zonas y el tiempo de permanencia en ellas.",
+   "3",
+   "Existen registros de video de la operación, pero estos no permiten reconstruir los recorridos ni la distribución de los desplazamientos dentro del almacén.",
+   "4",
+   "Esto dificulta identificar patrones de circulación, zonas de concentración y recorridos que podrían optimizarse.",
+   "OBJETIVOS",
+   "1",
+   "Obtener los recorridos realizados por las personas durante la operación para representar su distribución sobre el plano del almacén.",
+   "2",
+   "Determinar el tiempo de permanencia por zona y la cantidad de desplazamientos entre ellas para identificar zonas de concentración.",
+   "TIF2 · Augusto José Giuffrida Rey",
+   "18"
+  ]
+ },
+ {
+  "slide": 19,
+  "textos": [
+   "04  ·  TRAYECTORIAS EN ALMACENES",
+   "Matriz VISTA",
+   "V",
+   "Valor y volumen",
+   "Responsables de operaciones y encargados de almacén de una red de 9 sucursales, que actualmente tienen dificultades para conocer cómo se distribuyen los desplazamientos dentro de los almacenes.",
+   "I",
+   "Impacto e innovación",
+   "Obtención y visualización de información sobre los desplazamientos dentro del almacén a partir de registros de video, analizando recorridos y cantidad de desplazamientos sobre el plano del almacén.",
+   "S",
+   "Solución y alcance",
+   "MVP acotado a un almacén, con representación de recorridos sobre el plano y obtención del tiempo de permanencia y cantidad de desplazamientos entre zonas.",
+   "T",
+   "Teoría y tesis",
+   "Visión por computadora, análisis de trayectorias y representación espacial de datos.",
+   "A",
+   "Acceso a expertos",
+   "Acceso a profesionales de la empresa logística, con conocimiento de la operación y de la distribución de los almacenes, para definir zonas, recorridos relevantes y validar los resultados obtenidos.",
+   "TIF2 · Augusto José Giuffrida Rey",
+   "19"
+  ]
+ },
+ {
+  "slide": 20,
+  "textos": [
+   "04  ·  TRAYECTORIAS EN ALMACENES",
+   "Tabla de validación",
+   "¿Viabilidad del MVP en un semestre?",
+   "Sí",
+   "El alcance se limita a un almacén y un sector de operación, sin incluir identificación de personas, seguimiento entre puntos de captura ni procesamiento en tiempo real.",
+   "¿Justificación y novedad?",
+   "Sí",
+   "Actualmente se dispone de registros de video de la operación, pero no de información registrada sobre los recorridos de los trabajadores, el tiempo de permanencia por zona y los desplazamientos entre ellas.",
+   "¿Acceso al conocimiento?",
+   "Sí",
+   "Se cuenta con acceso a responsables y personal vinculado a la operación de los almacenes, que pueden aportar conocimiento del funcionamiento y de las zonas relevantes para el análisis.",
+   "¿Proyección académica (TIF4)?",
+   "Sí",
+   "El problema permite profundizar en análisis de trayectorias, transformación de coordenadas al plano del almacén y validación de mediciones, además de evaluar las técnicas de captura disponibles.",
+   "TIF2 · Augusto José Giuffrida Rey",
+   "20"
+  ]
+ }
+]

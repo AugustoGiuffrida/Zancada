@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Zancada · portada, el logotipo 1B es la portada</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500&display=swap">
+<style>body{margin:0}.s{width:1280px;height:720px;position:relative;overflow:hidden;font-family:'DM Sans',sans-serif}.eb{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;letter-spacing:2.5px}.lema{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:30px;line-height:1.2;letter-spacing:-.3px}.pie{font-size:14px}</style>
+</helmet>
+<div class="s" style="background:{{bg}};color:{{ink}}">
+<div class="eb" style="position:absolute;left:96px;top:72px">TRABAJO FINAL INTEGRADOR 2</div>
+<div style="position:absolute;left:96px;top:222px"><svg width="944" height="163.32179930795849" viewBox="0 0 578 100" style="display:block;overflow:visible"><g fill="none" stroke="{{ink}}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M7 35 H57 L7 93 H57"/><circle cx="116" cy="64" r="29"/><circle cx="366" cy="64" r="29"/><circle cx="454" cy="64" r="29"/><circle cx="542" cy="64" r="29"/><path d="M145 35 V93 M395 35 V93 M571 35 V93 M483 7 V93"/><path d="M175 35 V93 M175 64 A29 29 0 0 1 233 64 V93"/><path d="M314.2 45.4 A29 29 0 1 0 314.2 82.6"/></g><circle cx="542" cy="64" r="10" fill="{{second}}"/></svg></div>
+<div class="lema" style="position:absolute;left:96px;top:458px">La marcha, medida desde el celular</div>
+<div class="pie" style="position:absolute;left:96px;right:96px;bottom:52px;display:flex;justify-content:space-between;font-size:13px;color:{{muted}};opacity:.85"><div>Augusto José Giuffrida Rey</div><div>Ingeniería en Informática · Universidad de Mendoza</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"fondo":{"editor":"enum","options":["naranja","crema","noche"],"default":"naranja"},"$preview":{"width":1280,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const temas = {"naranja":{"bg":"#E4572E","ink":"#F7F5F0","second":"#15171C","muted":"#FBD9CE","tenue":"#EB7550","otroBg":"#15171C","otroMuted":"#A3A7B0"},"crema":{"bg":"#FBFAF7","ink":"#15171C","second":"#E4572E","muted":"#4B4F58","tenue":"#E9E5DC","otroBg":"#E4572E","otroMuted":"#FBD9CE"},"noche":{"bg":"#15171C","ink":"#F7F5F0","second":"#E4572E","muted":"#A3A7B0","tenue":"#2A2D35","otroBg":"#E4572E","otroMuted":"#FBD9CE"}};
+    return temas[this.props.fondo ?? 'naranja'] || temas.naranja;
+  }
+}
+</script>
+</body>
+</html>
