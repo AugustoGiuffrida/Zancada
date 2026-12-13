@@ -6,7 +6,7 @@ La defensa del pitch y del anteproyecto se aprobó en diciembre de 2026.
 
 ## Material presentado
 
-- **Pitch deck:** [TIF2-Pitch-Marcha-v3.pptx](../TIF2-Pitch-Marcha-v3.pptx), ocho slides. Se presentó desde Google Slides.
+- **Pitch deck:** [TIF2-Pitch-Marcha-v3.pptx](../pitch-deck-marcha/TIF2-Pitch-Marcha-v3.pptx), ocho slides. Se presentó desde Google Slides.
 - **Guion de la exposición:** [../pitch-deck-marcha/guion-exposicion.md](../pitch-deck-marcha/guion-exposicion.md). Incluye el discurso por slide, una versión de 30 a 40 segundos sin slides y las preguntas probables con sus respuestas.
 - **Modelo del pitch, slide por slide:** [../pitch-deck-marcha/modelo-v3.md](../pitch-deck-marcha/modelo-v3.md).
 - **Anteproyecto:** [anteproyecto.md](anteproyecto.md).

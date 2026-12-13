@@ -7,7 +7,7 @@ Esta carpeta genera dos presentaciones:
 
 ## Pitch de Zancada
 
-Genera `../TIF2-Pitch-Marcha-v3.pptx` (8 slides) y una vista de control en `build/pitch-v3.html`.
+Genera `../pitch-deck-marcha/TIF2-Pitch-Marcha-v3.pptx` (8 slides) y una vista de control en `build/pitch-v3.html`.
 
 ```bash
 npm install          # solo la primera vez

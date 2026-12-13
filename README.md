@@ -41,9 +41,8 @@ El motivo está en [docs/alcance-y-requisitos.md](docs/alcance-y-requisitos.md).
 | Carpeta o archivo | Qué es |
 |---|---|
 | `docs/` | La documentación de arriba |
-| `pitch-deck-marcha/` | Modelo del pitch slide por slide y guion de la exposición oral |
+| `pitch-deck-marcha/` | El pitch deck presentado (`TIF2-Pitch-Marcha-v3.pptx`), su modelo slide por slide y el guion de la exposición oral |
 | `deck-generator/` | Código que genera el pitch deck (Node y pptxgenjs) |
-| `TIF2-Pitch-Marcha-v3.pptx` | El pitch deck presentado |
 | `CLAUDE.md` | Contexto para sesiones de Claude Code |
 
 ## Uso de inteligencia artificial

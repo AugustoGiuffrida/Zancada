@@ -2,7 +2,7 @@
 // PITCH DECK v3 · Zancada — estructura Celita (portada, resumen, problema,
 // valor, arquitectura, competidores, ¿cuánto?) + magnitud.
 //
-//   node pitch-v3.js     escribe ../TIF2-Pitch-Marcha-v3.pptx y build/pitch-v3.html
+//   node pitch-v3.js     escribe ../pitch-deck-marcha/TIF2-Pitch-Marcha-v3.pptx y build/pitch-v3.html
 //
 // Mismo diseño que pitch.js (deck anterior). Texto en pitch-v3-contenido.js.
 // ---------------------------------------------------------------------------
@@ -15,7 +15,7 @@ const P = require('./pitch-v3-contenido');
 
 const { C, HEAD, BODY, caja, elipse, linea, txt, img, alturaTexto, fuente } = D;
 
-const SALIDA = process.env.SALIDA || path.join(__dirname, '..', 'TIF2-Pitch-Marcha-v3.pptx');
+const SALIDA = process.env.SALIDA || path.join(__dirname, '..', 'pitch-deck-marcha', 'TIF2-Pitch-Marcha-v3.pptx');
 const TOTAL = 8;
 const f = v => v * 0.75;
 
